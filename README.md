@@ -2,6 +2,14 @@
 
 A long, responsive one-page portfolio site built with semantic HTML5 and pure CSS3. No framework, no build step.
 
+**Live demo:** [elzero-black.vercel.app](https://elzero-black.vercel.app/)
+
+## Screenshots
+
+![Portfolio home section](https://github.com/user-attachments/assets/2ba275cd-108d-4a21-9c7e-feb90971fc0a)
+
+![Pricing plans section](https://github.com/user-attachments/assets/52944580-35f4-45be-9cdf-f08e59e28a48)
+
 ## Sections
 
 Landing header, Articles, Gallery, Features, Testimonials, Team members, Services, Skills, How it works, Latest events, Pricing plans, Top videos, Statistics and a discount request form.
