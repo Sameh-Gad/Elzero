@@ -1,0 +1,45 @@
+# Elzero Portfolio Page
+
+A long, responsive one-page portfolio site built with semantic HTML5 and pure CSS3. No framework, no build step.
+
+## Sections
+
+Landing header, Articles, Gallery, Features, Testimonials, Team members, Services, Skills, How it works, Latest events, Pricing plans, Top videos, Statistics and a discount request form.
+
+## Highlights
+
+- **Responsive layout:** Flexbox and CSS Grid with media queries for mobile, tablet and desktop.
+- **Accessible markup:** landmark elements, labelled sections (`aria-labelledby`) and alt text on images.
+- **Lighter assets:** WebP images, self-hosted Font Awesome and a single Google Fonts request (Cairo).
+- **Small and dependency free:** open `index.html` and it works (one small inline script fades lazy-loaded images in).
+
+## Tech stack
+
+HTML5 · CSS3 (custom properties, Flexbox, Grid, media queries) · Font Awesome · Google Fonts (Cairo) · WebP
+
+## Run locally
+
+```bash
+git clone https://github.com/Sameh-Gad/Elzero.git
+cd Elzero
+python3 -m http.server 5500
+```
+
+Then open http://localhost:5500.
+
+## Project structure
+
+```text
+Elzero/
+├── index.html          # the page
+├── css/
+│   ├── normalize.css   # reset
+│   ├── all.min.css     # Font Awesome icons
+│   └── style.css       # main stylesheet
+├── img/                # WebP imagery
+└── webfonts/           # Font Awesome font files
+```
+
+## Credits
+
+Built as part of my frontend learning journey, following the portfolio exercise from [Elzero Web School](https://elzero.org/). The markup and styling are my own implementation.
