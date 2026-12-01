@@ -1396,7 +1396,7 @@ font-size: clamp(22px, 2.5vw, 26px);
   min-height: 100vh;
 }
 .discount .image {
-  background-image: url(../imgs/discount-background1.jpg);
+  background-image: url(../img/discount-background1.webp);
   background-size: cover;
   color: var(--white-color);
   flex-basis: 50%;
