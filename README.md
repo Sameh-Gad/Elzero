@@ -1,9 +1,7 @@
 # Elzero Portfolio Page
 ## Project Background
 
-This is an independent personal project that I planned and built myself using HTML and CSS.
-
-Despite the repository name, this project is not based on an Elzero Web School course or course walkthrough. It represents my own practical work in building and styling web pages.
+This project is based on the original HTML/CSS project provided by Elzero Web School as part of the course. I used the instructor's project as the starting point and independently modified the visual design, UI and UX. This repository is presented as a course-based adaptation, not as an original project.
 
 A long, responsive one-page portfolio site built with semantic HTML5 and pure CSS3. No framework, no build step.
 
