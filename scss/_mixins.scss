@@ -1,0 +1,21 @@
+// Reusable mixins. Breakpoint mixins wrap media queries so widths are
+// written once per call site instead of repeating the full @media syntax.
+
+@mixin below($width) {
+  @media (max-width: $width) {
+    @content;
+  }
+}
+
+@mixin above($width) {
+  @media (min-width: $width) {
+    @content;
+  }
+}
+
+// Center content on both axes with flexbox.
+@mixin flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
