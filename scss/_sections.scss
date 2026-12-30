@@ -790,7 +790,7 @@ font-size: clamp(22px, 2.5vw, 26px);
   caret-color: $main-color;
 }
 
-.events .subscribe form input[type="email"]:focus {outline: none;}
+.events .subscribe form input[type="email"]:focus-visible {outline: 3px solid $main-color; outline-offset: 2px;}
 
 .events .subscribe form input[type="email"]::placeholder {transition: opacity $main-transition;}
 
@@ -1141,7 +1141,7 @@ font-size: clamp(22px, 2.5vw, 26px);
   height: 200px;
 }
 
-.discount .form .input:focus {outline: none;}
+.discount .form .input:focus-visible {outline: 3px solid $main-color; outline-offset: 2px;}
 
 .discount .form [type="submit"] {
   display: block;
