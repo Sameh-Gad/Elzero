@@ -3,7 +3,7 @@
 
 This project is based on the original HTML/CSS project provided by Elzero Web School as part of the course. I used the instructor's project as the starting point and independently modified the visual design, UI and UX. This repository is presented as a course-based adaptation, not as an original project.
 
-A long, responsive one-page portfolio site built with semantic HTML5 and pure CSS3. No framework, no build step.
+A long, responsive one-page portfolio site built with semantic HTML5 and SCSS compiled to CSS3. No CSS framework.
 
 **Live demo:** [elzero-black.vercel.app](https://elzero-black.vercel.app/)
 
@@ -38,7 +38,7 @@ Known limitations, left alone on purpose: the brand blue (`#2196f3`) as small li
 
 ## Tech stack
 
-HTML5 · CSS3 (custom properties, Flexbox, Grid, media queries) · Font Awesome · Google Fonts (Cairo) · WebP
+HTML5 · SCSS (variables, mixins, partials) compiled to CSS3 ( Flexbox, Grid, media queries) · Font Awesome · Google Fonts (Cairo) · WebP
 
 ## Run locally
 
@@ -61,4 +61,23 @@ Elzero/
 │   └── style.css       # main stylesheet
 ├── img/                # WebP imagery
 └── webfonts/           # Font Awesome font files
+```
+
+## Styles (SCSS)
+
+Styles are authored in SCSS under `scss/` and compiled to `css/style.css`, which is
+committed so the page works as-is (including on GitHub Pages):
+
+- `scss/_variables.scss` — design tokens (`$variables`, converted from the
+  original CSS custom properties)
+- `scss/_mixins.scss` — `below()` / `above()` breakpoint mixins and a
+  `flex-center` mixin
+- `scss/_base.scss and _sections.scss` — the styles, loaded with `@use`
+- `scss/style.scss` — entry point
+
+To rebuild after editing the SCSS:
+
+```bash
+npm install
+npm run build
 ```
